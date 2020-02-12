@@ -1,10 +1,10 @@
-Welcome to the Cache-Management-API-for-EMT-Classic-mode-using-Cassandra wiki!
+# Welcome to the Cache-Management-API-for-EMT-Classic-mode-using-Cassandra wiki!
 
 The Scripts are based on the Jython which we used to perform CRUD function in the KPS that can be used a distributed Cache in EMT and Classic solution.
 
 Here are the details of the 5 API's :-
 
-1. Create new Record - This policy will create a new entry in the Cassandra cache table with a value of TTL (Time to live - till the time new entry will stay in the Cassandra cache table).
+### # 1. Create new Record - This policy will create a new entry in the Cassandra cache table with a value of TTL (Time to live - till the time new entry will stay in the Cassandra cache table).
 
  
 
@@ -44,7 +44,7 @@ return True
 
  
 
-2. Delete a record -  This policy is to delete a Cassandra entry.
+### 2. Delete a record -  This policy is to delete a Cassandra entry.
 
  
 
@@ -72,7 +72,7 @@ return True
 
  
 
-3. Extend TTL for a record - This policy is to update the TTL value of a entry that already exist in the Cassandra cache table.
+### 3. Extend TTL for a record - This policy is to update the TTL value of a entry that already exist in the Cassandra cache table.
 
  
 
@@ -110,7 +110,7 @@ return True
 
  
 
-4. Read a record - This policy is to check if any entry exist in the Cassandra cache table.
+### 4. Read a record - This policy is to check if any entry exist in the Cassandra cache table.
 
  
 
@@ -138,7 +138,7 @@ return True
 
  
 
-5. Update a record - This policy is to update any one existing entry in the Cassandra cache table and then update it with the new record and TTL value's.
+### 5. Update a record - This policy is to update any one existing entry in the Cassandra cache table and then update it with the new record and TTL value's.
 
  
 
