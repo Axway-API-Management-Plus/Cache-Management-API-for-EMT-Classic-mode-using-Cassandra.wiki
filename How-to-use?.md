@@ -97,8 +97,15 @@ return True
 
 ==============================================
 
+Like in the "Throttling Filter" allow 10 messages in very 60 seconds (1 minute) based on the url(http.request.incoming.path).
 
-### This is a good example to use the Cache management API's
+Now this same use case is replicated in the policy.
+
+Where id and data has the data of the url and "Total_Hits" of hits allowed is 10 message and as TTL (Time To Live) value is set to 60 seconds, hence it corresponds to the same setting of the throttling filter mentioned above.
+
+To keep the count of current number of hits we have the column "Actual_Hits" which we increment each time when the API is called. When the Actual_Hits and Total_Hits get same value (in my demo the limit was 10) then we have reached the throttling limit and further hits will be blocked till the TTL (60 seconds is not completed).
+
+### This is just an example you can create more complex logic based on your requirements
 
  
 
