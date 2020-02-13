@@ -7,14 +7,14 @@ We will discuss a example how to do throttling using these scripts. This is very
 
 
 
-Create a KPS table with the required Schema
+### Create a KPS table with the required Schema
 
 
-We updated our scripts according to the KPS Schema
+### We updated our scripts according to the KPS Schema
 
  
 
-"Read a record"
+### "Read a record"
 
 ===================================================
 
@@ -34,7 +34,7 @@ return True
 
  
 
-"Create new Record"
+### "Create new Record"
 
 =====================================================
 
@@ -64,7 +64,7 @@ return True
 
  
 
-"Update a record"
+### "Update a record"
 
 ===================================================
 
