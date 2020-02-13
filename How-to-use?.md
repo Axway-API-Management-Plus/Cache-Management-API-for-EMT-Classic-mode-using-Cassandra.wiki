@@ -5,10 +5,11 @@ Here we have some examples how to use scripts to solve complex issue.
 ### Throttling in EMT mode (with docker's or pod's)
 We will discuss a example how to do throttling using these scripts. This is very useful in case of docker or Kubernetes mode.
 
+![Policy]( https://github.com/Axway-API-Management-Plus/Cache-Management-API-for-EMT-Classic-mode-using-Cassandra/blob/master/lib/images/Policy.PNG )
 
 
 ### Create a KPS table with the required Schema
-
+![Kps]( https://github.com/Axway-API-Management-Plus/Cache-Management-API-for-EMT-Classic-mode-using-Cassandra/blob/master/lib/images/Kps.PNG )
 
 ### We updated our scripts according to the KPS Schema
 
@@ -99,7 +100,11 @@ return True
 
 Like in the "Throttling Filter" allow 10 messages in very 60 seconds (1 minute) based on the url(http.request.incoming.path).
 
+![Throttling]( https://github.com/Axway-API-Management-Plus/Cache-Management-API-for-EMT-Classic-mode-using-Cassandra/blob/master/lib/images/Throttling_Filter.PNG )
+
 Now this same use case is replicated in the policy.
+
+![Kps]( https://github.com/Axway-API-Management-Plus/Cache-Management-API-for-EMT-Classic-mode-using-Cassandra/blob/master/lib/images/Kps.PNG )
 
 Where id and data has the data of the url and "Total_Hits" of hits allowed is 10 message and as TTL (Time To Live) value is set to 60 seconds, hence it corresponds to the same setting of the throttling filter mentioned above.
 
