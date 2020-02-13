@@ -16,7 +16,7 @@ We updated our scripts according to the KPS Schema
 
 "Read a record"
 
-=========================================================================
+===================================================
 
 from com.vordel.kps import Table, ObjectNotFound
 
@@ -30,13 +30,13 @@ except ObjectNotFound:
 return False
 return True
 
-============================================================================
+====================================================
 
  
 
 "Create new Record"
 
-==========================================================================
+=====================================================
 
 from java.util import HashMap
 from com.vordel.kps import Table, ObjectExists
@@ -60,13 +60,13 @@ except ObjectExists:
 return False
 return True
 
-=========================================================================
+=================================================
 
  
 
 "Update a record"
 
-=========================================================================
+===================================================
 
 from java.util import HashMap
 from com.vordel.kps import Table, ObjectNotFound
@@ -95,7 +95,7 @@ except ObjectNotFound:
 return False
 return True
 
-=====================================================================
+==============================================
 
 
 This is a good example to use the Cache management API's
